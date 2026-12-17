@@ -1,4 +1,8 @@
-# Integration of the vdid-sdk-web
+# Embedding vdid-sdk-web in an iframe
+
+This demo starts a verification session and displays it in an iframe. See [Verification.tsx](./src/Verification.tsx) for the camera permissions and the message handler that receives events from the embedded flow.
+
+For an overview of how a selfie is used to compare faces and check for signs of a live person, see [face matching and liveness detection](https://www.sumamexico.com/en/biometria-facial) from SUMA México.
 
 ## Getting Started
 
